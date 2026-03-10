@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+
+# Generated reports (keep the folder, ignore the files)
+reports/*.html
+reports/*.json
+!reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
